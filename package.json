@@ -1,0 +1,13 @@
+{
+  "name": "pbl3-redes",
+  "version": "1.0.0",
+  "description": "Projeto PBL3 Redes",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^2.0.0",
+    "hardhat": "^2.12.0"
+  }
+}
